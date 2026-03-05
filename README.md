@@ -21,7 +21,8 @@
     npm install
     npm run dev
    ```
-In this team project, I developed key administrative and employee-facing features for the EmployeeOS platform, ensuring smooth integration between the React frontend and Spring Boot backend.
+
+# In this team project, I developed key administrative and employee-facing features for the EmployeeOS platform, ensuring smooth integration between the React frontend and Spring Boot backend.
 
 Employee Features
 - Built the profile dashboard with tracked working hours and monthly salary calculations.
